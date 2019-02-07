@@ -1,0 +1,1 @@
+![The 10 Most Admired Women in Educational Sector for 2018](https://theknowledgereview.com/wp-content/uploads/2019/01/2019-01-09_new.jpg)
